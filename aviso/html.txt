@@ -1,0 +1,7 @@
+<div class="hz">
+  <div class="mundo"><div class="balda"></div><div class="cambio"></div></div>
+  <div class="nb n0"></div><div class="nb n1"></div><div class="nb n2"></div><div class="nb n3"></div><div class="nb n4"></div><div class="nb n5"></div><div class="nb n6"></div><div class="nb n7"></div><div class="nb n8"></div><div class="nb n9"></div><div class="nb n10"></div><div class="nb n11"></div>
+  <div class="hx"><div class="hy"><div class="hh"></div></div></div>
+  <p class="t1">{username}</p>
+  <p class="t2">ya es inusual</p>
+</div>
